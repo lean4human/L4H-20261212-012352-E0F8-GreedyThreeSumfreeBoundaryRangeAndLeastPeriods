@@ -24,6 +24,30 @@
           "value": "该分类对每个参数判定每个整数是否属于值域，并确定周期尾部的最早起点、最短周期及步进增量。"
         }
       },
+      "review": {
+        "boundary_cases": "The three small parameters have separate explicit blocks and numeric periods. The uniform branch begins at six. Small-case translates include index zero and uniform tail translates begin at index one.",
+        "correspondence": {
+          "conclusion": "The target gives all members in both directions, the exact periodic parameters, the increment over one period, and the two equivalences for all onset and period choices and all positive membership shifts.",
+          "correspondence": "The membership disjunctions encode the listed heads and translated blocks. The range equivalence and the strictly increasing enumeration tie all conclusions to the same greedy sequence.",
+          "definitions": "The next term is the least integer beyond the last term that avoids sums of three distinct earlier values. The range is enumerated increasingly from zero and a gap is the difference of consecutive entries.",
+          "hypotheses": "The parameter is an integer at least three, equivalently a natural number at least three. Indexes and cutoffs are nonnegative, while candidate periods and membership shifts are positive.",
+          "reviewer": "site-review-fbVEHdY7fnLYO3-qdIywjHvJFE31TP_LtSk1eWjbSrc",
+          "scope": "The exact classification addresses the independently posed corrected-range follow-up. It covers all parameters in that family, including the two exclusions from the paper’s numerical prediction.",
+          "source_statement": "The first paragraph of the public GitHub follow-up asks for the complete strict greedy range, the least difference preperiod and period, and the value increment for every parameter at least three. The versioned paper supplies the seed family and conventions."
+        },
+        "dependencies": "The frozen Lean target uses Mathlib and independently defines the greedy rule and classification. The paper provides the sequence conventions, the public comment provides the full follow-up, and the pinned upstream theorem is prior proof evidence.",
+        "domains": "Natural numbers suffice for the positive sequence values and for all nonnegative indexes, cutoffs, block indices and candidate values. All intervals are understood as sets of integers with both endpoints.",
+        "evidence": {
+          "audit_sha256": "fa4bce4173399a0dea300b10b4ff43e2b23d505b360a93725b17dfb3c2998e2e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "326c49a396e09688c51708feb1afb678548f74577fb69a10c8a9cf529eccb968"
+        },
+        "nonvacuity": "The seed list is strictly increasing in every allowed case, the next-entry existence lemma supports every extension, and the positive displayed periods satisfy the qualifying equivalences at their stated onsets.",
+        "preparer": "site-publication-f37c2891a61473726712077a9f05c8f8461225e9",
+        "reviewer": "site-review-fbVEHdY7fnLYO3-qdIywjHvJFE31TP_LtSk1eWjbSrc",
+        "source_sha256": "d126b33cad2dc074bd4a413a92f9712b63311796a21009443771ba4c7bb6e36a",
+        "target_digest": "8694d18de05a258b8a18fd59b9690c56050398710b451c7e4584cc1eb88e5c89"
+      },
       "source": {
         "authors": [
           "ElonSG"
@@ -34,7 +58,7 @@
         "revision": "f37c2891a61473726712077a9f05c8f8461225e9",
         "sha256": "d126b33cad2dc074bd4a413a92f9712b63311796a21009443771ba4c7bb6e36a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8694d18de05a258b8a18fd59b9690c56050398710b451c7e4584cc1eb88e5c89"
     }
   }
