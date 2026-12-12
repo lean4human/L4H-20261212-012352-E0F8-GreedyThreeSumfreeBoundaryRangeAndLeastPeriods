@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The prefix with extension index zero includes all three seeds, and the first extension examines candidates strictly above the third seed.",
+      "clause": "greedy-definition",
+      "conclusion": "Taking the least permitted number above the current head implements successive scanning, since every skipped number is already forbidden by that prefix.",
+      "definitions": "The reversed initial prefix stores the third, second and first seeds. The Boolean test uses two strict comparisons and tests the exact three-term sum.",
+      "dependencies": "The definition uses finite list membership and least-natural-number selection. The manuscript convention for the range is the union of all greedy prefixes.",
+      "hypotheses": "For the stated parameter bound the three seeds are positive and strictly increasing, and the natural arithmetic gives the same third seed as in the manuscript.",
+      "nonvacuity": "The next-entry lemma bounds each prior summand by the prefix sum and exhibits a larger candidate, so the least-candidate recursion always continues.",
+      "quantifiers": "Every integer parameter at least three is allowed. At each stage the three summands range over all entries accepted earlier.",
+      "scope_and_credit": "The initial greedy rule comes from van Berkel and Bosma. ElonSG uses that rule for the full-family follow-up in the first paragraph of the recorded comment.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four uses the default onset and the special period and increment. Six is the first input to which all three uniform expressions apply.",
+      "clause": "parameter-values",
+      "conclusion": "The case functions yield five, one and five for three, seven, three and twenty-seven for four, thirteen, ten and one hundred and four for five, and the displayed general triple.",
+      "definitions": "The three Lean functions supply the least gap onset, least positive gap period and positive value increment, in the same order as the manuscript.",
+      "dependencies": "The functions only assign candidate values. Their leastness and their role in the enumeration are obligations in the conjunction following the definitions.",
+      "hypotheses": "The target assumes only that the natural parameter is at least three. Its disjoint cases exhaust precisely the integer parameters in the statement.",
+      "nonvacuity": "Every specified case is inhabited and has positive period and increment. The later period equivalences and step equation give the table its asserted meaning.",
+      "quantifiers": "The displayed triple is asserted for every parameter in the domain, with one row for each of three, four and five and one row for all larger parameters.",
+      "scope_and_credit": "The numerical entries describe the corrected classification requested in the comment. The printed numerical prediction is attributed to van Berkel and Bosma.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A translate of index zero includes the first block itself. The bound by its base point excludes smaller numbers even when the residue agrees.",
+      "clause": "small-parameter-ranges",
+      "conclusion": "Each case accepts exactly a listed head value or a value in a nonnegative translate of that case’s first repeated block.",
+      "definitions": "The three head lists and first blocks match every listed entry in order. The lower-bound and equal-residue test implements nonnegative translation by the case modulus.",
+      "dependencies": "The cases are branches of the classified predicate and the main range equivalence applies to every natural candidate value.",
+      "hypotheses": "The small cases use their own positive moduli, respectively five, twenty-seven and one hundred and four, under the common seed convention.",
+      "nonvacuity": "Each head contains the seeds and each first block is nonempty. Positive moduli give infinitely many permitted translates.",
+      "quantifiers": "For each of the three small parameters and every candidate value, the union includes every translate with a nonnegative block index.",
+      "scope_and_credit": "These lists answer the separate corrected-range question, which includes the two parameters excepted by the printed numerical clause and the parameter four counterexample.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both ends of each interval are included. The first tail block has index one, so the unshifted residue interval is not inserted as a tail block.",
+      "clause": "uniform-range",
+      "conclusion": "The Lean head disjunction and tail witnesses describe exactly the union in the manuscript, with both membership directions required by the outer equivalence.",
+      "definitions": "The three singleton alternatives and the closed initial interval form the head. The existential formula gives a closed residue interval shifted by a positive multiple of the increment.",
+      "dependencies": "The target uses natural addition, multiplication and subtraction. The parameter lower bound makes all endpoint expressions coincide with integer arithmetic.",
+      "hypotheses": "The uniform branch is reached after the three smaller parameters are exhausted. Every displayed endpoint is nonnegative within the stated domain.",
+      "nonvacuity": "At every parameter in this branch both intervals are nonempty, and the positive increment gives a first translate and arbitrarily large further translates.",
+      "quantifiers": "The remaining parameters are exactly the integers at least six. The tail index ranges over all positive natural numbers.",
+      "scope_and_credit": "The uniform range belongs to ElonSG’s full-family follow-up. The source paper identifies this boundary family in the paragraphs preceding Conjecture Four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The index starts at zero, and the empty extension prefix already contains the three seeds. Values below the first seed are absent from the range.",
+      "clause": "increasing-enumeration",
+      "conclusion": "The two equivalences identify the greedy range both with the displayed classification and with the values taken by the enumeration.",
+      "definitions": "The range of the enumeration is expressed by the existence of a natural index. Strict monotonicity gives an increasing enumeration without repetitions.",
+      "dependencies": "The enumeration clause ties the definitions of the greedy and classified predicates to the later difference and increment clauses.",
+      "hypotheses": "The enumeration is over the range of the greedy rule with the fixed seeds and the parameter at least three.",
+      "nonvacuity": "The least-next-entry construction always extends the sequence, and exact membership prevents vacuous period statements about an unrelated enumeration.",
+      "quantifiers": "The same strictly increasing natural sequence is used for all period assertions at the chosen parameter, and exact membership is asserted for every value.",
+      "scope_and_credit": "The manuscript and Lean both enumerate the exact greedy range asked for in the first paragraph of the public follow-up.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The candidate onset may equal the minimum, and the least period itself is allowed. Earlier onsets and positive nonmultiples fail the corresponding condition.",
+      "clause": "least-gap-onset-and-period",
+      "conclusion": "All the tested gaps repeat exactly when the onset is at least the displayed least onset and the displayed least positive period divides the candidate period.",
+      "definitions": "The first difference at an index is the following term minus the current term. Strict increase makes natural subtraction agree with the stated difference.",
+      "dependencies": "This clause uses the same increasing enumeration as the range condition and shares the piecewise table of period parameters.",
+      "hypotheses": "The candidate period must be strictly positive. Onsets and indices can be zero, in accord with the manuscript’s zero-based enumeration.",
+      "nonvacuity": "Taking the displayed positive period and its displayed onset realizes equality in both minima, so the implications do not only provide lower bounds.",
+      "quantifiers": "The equivalence ranges over every natural onset, every positive candidate period, and all gap indices at or above the candidate onset.",
+      "scope_and_credit": "The source paper defines the minimum-period convention for first differences. The follow-up asks for the corrected least parameters throughout the family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first allowed index is exactly the least onset. The equality is required there and at every later index.",
+      "clause": "period-increment",
+      "conclusion": "The value at the advanced index equals the value at the current index plus the stated one-period increment.",
+      "definitions": "The shift in the index is the difference period, and the increment on the value side is the modulus from the parameter table.",
+      "dependencies": "The identity is a separate conjunct, sharing the enumeration and all three parameters with the other period clauses.",
+      "hypotheses": "The onset, period and increment are fixed by the parameter, and the bound on the index is inclusive.",
+      "nonvacuity": "The enumeration is defined at every natural index and the table gives a positive index advance and a positive value increment in every case.",
+      "quantifiers": "For every natural index at or above the displayed onset, advancing by the displayed period is asserted for the same increasing enumeration.",
+      "scope_and_credit": "The one-period value increment is explicitly requested in the opening sentence of the independent follow-up.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The cutoff comparison is inclusive. The least modulus itself works, while any positive shift not divisible by it fails to preserve eventual membership.",
+      "clause": "eventual-membership-shifts",
+      "conclusion": "A positive shift works beyond some cutoff exactly when the displayed modulus divides that shift, giving both attainment and minimality.",
+      "definitions": "Eventual preservation compares membership of a value with membership of that value plus the shift. The Lean biconditional reverses those sides symmetrically.",
+      "dependencies": "This conjunct uses the greedy range and the displayed modulus. It preserves the distinction between a value shift and a period measured in sequence entries.",
+      "hypotheses": "The shift must be positive, and the cutoff may be zero. Membership is in the same greedy range fixed by the seeds.",
+      "nonvacuity": "The table gives a positive modulus in every case, so choosing the modulus supplies an admissible shift and establishes eventual periodicity.",
+      "quantifiers": "For each positive natural shift there is an existential natural cutoff followed by a universal test of all values at or above that cutoff.",
+      "scope_and_credit": "The paper interprets eventual periodicity through the characteristic sequence. The corrected classification describes its positive shifts throughout the independently posed family.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "326c49a396e09688c51708feb1afb678548f74577fb69a10c8a9cf529eccb968",
+  "repository": "lean4human/L4H-20261212-012352-E0F8-GreedyThreeSumfreeBoundaryRangeAndLeastPeriods",
+  "reviewer_operation": "site-review-fbVEHdY7fnLYO3-qdIywjHvJFE31TP_LtSk1eWjbSrc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The public follow-up’s first paragraph independently requests the complete strict greedy range for the full seed family and the exact least gap onset, least positive gap period and one-period value increment. The manuscript resolves these requests through explicit disjoint cases, an exact range equality, both directions of the gap criterion and the step identity. It also records the equivalent characteristic-sequence period information by identifying every positive eventual membership shift. Section One of the fixed second paper version supports the seed, greedy rule and minimality conventions, and the later classification supplies the corrected values. The audit accounts for all manuscript obligations and the three exceptional branches.",
+  "source_digest": "d126b33cad2dc074bd4a413a92f9712b63311796a21009443771ba4c7bb6e36a",
+  "target_id": "proposition"
+}
