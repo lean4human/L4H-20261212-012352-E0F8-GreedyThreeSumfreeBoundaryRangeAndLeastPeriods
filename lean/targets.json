@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-012352-E0F8-GreedyThreeSumfreeBoundaryRangeAndLeastPeriods",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Prove the following exact classification for every integer $d\\ge3$. The least first-difference preperiod $k$, least positive first-difference period $p$, and value increment $m$ over one period are given by\n\n$$\n(k,p,m)=\\begin{cases}\n(5,1,5)&d=3,\\\\\n(7,3,27)&d=4,\\\\\n(13,10,104)&d=5,\\\\\n(d+3,d,8d-3)&d\\ge6.\n\\end{cases}\n$$\n\nFor the three small parameters, let $H_d$ and $B_d$ be the head and first block shown below.\n\n$$\n\\begin{aligned}\nH_3&=\\{1,2,5,6,7\\}, & B_3&=\\{11\\}\\\\\nH_4&=\\{1,3,7,8,9,10,15\\}, & B_4&=\\{29,35,36\\}\\\\\nH_5&=\\{1,4,9,10,11,12,13,19,37,45,46,72,79\\}, & B_5&=\\{80,81,114,115,116,123,149,150,158,176\\}.\n\\end{aligned}\n$$\n\n$$S_d=H_d\\cup\\bigcup_{j\\ge0}(B_d+jm),\\qquad d\\in\\{3,4,5\\}.$$\n\nFor the remaining parameters the full range is given by\n\n$$\nS_d=\\{1,d-1,4d-1\\}\\cup[2d-1,3d-2]\n\\cup\\bigcup_{j\\ge1}\\bigl(j(8d-3)+[2d-2,3d-3]\\bigr),\\qquad d\\ge6.\n$$\n\nFor each onset $K\\ge0$ and positive candidate period $P$,\n\n$$\n\\bigl(\\forall i\\ge K,\\ D_{i+P}=D_i\\bigr)\\quad\\Longleftrightarrow\\quad K\\ge k\\ \\land\\ p\\mid P .\n$$\n\nAdvancing by $p$ entries adds $m$ throughout the periodic tail.\n\n$$s_{i+p}=s_i+m\\qquad (i\\ge k).$$\n\nFor every positive membership shift $q$, the following equivalence also holds.\n\n$$\n\\bigl(\\exists N\\ge0,\\ \\forall n\\ge N,\\ n\\in S_d\\iff n+q\\in S_d\\bigr)\n\\quad\\Longleftrightarrow\\quad m\\mid q .\n$$",
+          "title": "Exact classification of the boundary family of greedy three-sumfree sequences",
+          "value": "The classification determines membership at every value and gives the first onset, least period, and increment of the periodic tail for every parameter."
+        },
+        "zh": {
+          "statement": "证明对每个整数 $d\\ge3$ 均成立的下列精确分类。最短一阶差分前周期长度 $k$、最短正差分周期 $p$ 及跨一周期的数值增量 $m$ 如下。\n\n$$\n(k,p,m)=\\begin{cases}\n(5,1,5)&d=3,\\\\\n(7,3,27)&d=4,\\\\\n(13,10,104)&d=5,\\\\\n(d+3,d,8d-3)&d\\ge6.\n\\end{cases}\n$$\n\n三个小参数的有限首段 $H_d$ 与首个重复块 $B_d$ 如下。\n\n$$\n\\begin{aligned}\nH_3&=\\{1,2,5,6,7\\}, & B_3&=\\{11\\}\\\\\nH_4&=\\{1,3,7,8,9,10,15\\}, & B_4&=\\{29,35,36\\}\\\\\nH_5&=\\{1,4,9,10,11,12,13,19,37,45,46,72,79\\}, & B_5&=\\{80,81,114,115,116,123,149,150,158,176\\}.\n\\end{aligned}\n$$\n\n$$S_d=H_d\\cup\\bigcup_{j\\ge0}(B_d+jm),\\qquad d\\in\\{3,4,5\\}.$$\n\n其余参数的完整值域由下式给出。\n\n$$\nS_d=\\{1,d-1,4d-1\\}\\cup[2d-1,3d-2]\n\\cup\\bigcup_{j\\ge1}\\bigl(j(8d-3)+[2d-2,3d-3]\\bigr),\\qquad d\\ge6.\n$$\n\n对每个起始下标 $K\\ge0$ 和候选正周期 $P$，都有下列等价关系。\n\n$$\n\\bigl(\\forall i\\ge K,\\ D_{i+P}=D_i\\bigr)\\quad\\Longleftrightarrow\\quad K\\ge k\\ \\land\\ p\\mid P .\n$$\n\n在周期尾部前进 $p$ 项，数值增加 $m$。\n\n$$s_{i+p}=s_i+m\\qquad (i\\ge k).$$\n\n对每个正平移量 $q$，还有下列等价关系。\n\n$$\n\\bigl(\\exists N\\ge0,\\ \\forall n\\ge N,\\ n\\in S_d\\iff n+q\\in S_d\\bigr)\n\\quad\\Longleftrightarrow\\quad m\\mid q .\n$$",
+          "title": "边界初值族的严格贪心三项无和数列的精确分类",
+          "value": "该分类对每个参数判定每个整数是否属于值域，并确定周期尾部的最早起点、最短周期及步进增量。"
+        }
+      },
+      "source": {
+        "authors": [
+          "ElonSG"
+        ],
+        "locator": "Comment #7401184474, first paragraph, posted 2026-12-04 at 04:24:13 UTC.",
+        "path": "README.md",
+        "prior_credit": "ElonSG posed the corrected classification and then supplied its proof in Trureturing PR #39552. Daan van Berkel and Wieb Bosma introduced the family and the original periodicity conjecture.",
+        "revision": "f37c2891a61473726712077a9f05c8f8461225e9",
+        "sha256": "d126b33cad2dc074bd4a413a92f9712b63311796a21009443771ba4c7bb6e36a"
+      },
+      "state": "preparing",
+      "target_digest": "8694d18de05a258b8a18fd59b9690c56050398710b451c7e4584cc1eb88e5c89"
+    }
+  }
 }
